@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Evaluación de nuestra página</title>
+
+    <style>
+        body {
+            font-family: "Comic Sans MS", cursive;
+            background: linear-gradient(135deg, #263b65, #526fa3, #899bbd);
+            padding: 30px;
+        }
+
+        .contenedor {
+            background: #f4f5f8;
+            max-width: 650px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 20px;
+            border: 3px solid #7186b1;
+            box-shadow: 0 0 15px #1d2d4b;
+        }
+
+        h1 {
+            color: #293f6c;
+            text-align: center;
+        }
+
+        label {
+            color: #344766;
+            font-weight: bold;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 18px;
+            border: 1px solid #b8c8e2;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-family: "Comic Sans MS", cursive;
+        }
+
+        button {
+            background: #425e91;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            font-family: "Comic Sans MS", cursive;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #293f6c;
+        }
+
+        .correo {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .correo a {
+            color: #293f6c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>¡EVALÚA NUESTRA PÁGINA WEB!</h1>
+
+        <p>Gracias por visitar nuestra página. Tu opinión es muy importante para nosotros.</p>
+
+        <form>
+
+            <label>Nombre:</label>
+            <input type="text" placeholder="Escribe tu nombre">
+
+            <label>¿Cómo calificas nuestra página?</label>
+            <select>
+                <option>Excelente</option>
+                <option>Buena</option>
+                <option>Regular</option>
+                <option>Mala</option>
+            </select>
+
+            <label>¿La información fue clara?</label>
+            <select>
+                <option>Sí</option>
+                <option>Más o menos</option>
+                <option>No</option>
+            </select>
+
+            <label>¿Te gustó el diseño?</label>
+            <select>
+                <option>Mucho</option>
+                <option>Regular</option>
+                <option>Poco</option>
+            </select>
+
+            <label>¿Fue fácil navegar por la página?</label>
+            <select>
+                <option>Sí</option>
+                <option>Más o menos</option>
+                <option>No</option>
+            </select>
+
+            <label>¿Qué fue lo que más te gustó?</label>
+            <textarea rows="4" placeholder="Escribe tu respuesta"></textarea>
+
+            <label>¿Qué mejorarías de nuestra página?</label>
+            <textarea rows="4" placeholder="Escribe tus sugerencias"></textarea>
+
+            <label>Comentarios adicionales:</label>
+            <textarea rows="4" placeholder="Déjanos tus comentarios"></textarea>
+
+        </form>
+
+        <div class="correo">
+            <p>Cuando termines, envíanos tus respuestas por correo:</p>
+
+            <a href="mailto:tucorreo@gmail.com?subject=Evaluacion%20de%20la%20pagina">
+                ENVIAR
+            </a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
